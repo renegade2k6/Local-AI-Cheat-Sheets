@@ -1,0 +1,69 @@
+when,model,settings,load_s,vram_mib,prompt_tps,gen_tps
+2026-11-23 17:24,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 32,768, GPU auto-fit, vision, port 8089",4.6,4494,5335,93.9
+2026-11-21 20:39,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 131,072, GPU auto-fit, KV in RAM, vision, port 8089",5.2,6123,3627,26.7
+2026-11-21 20:40,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 65,536, GPU auto-fit, KV in RAM, vision, port 8089",4.7,4994,3616,27.1
+2026-11-21 20:41,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 65,536, GPU auto-fit, KV in RAM, port 8089",4.1,4296,3854,27.2
+2026-11-21 20:42,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 32,768, GPU auto-fit, vision, port 8089",4.1,4522,5948,101.4
+2026-11-21 20:44,"Underdog-Saluki-27B-1.0-IQ2-mix.gguf","ctx 16,896, GPU auto-fit, vision, port 8089",10.2,10152,575,23.0
+2026-11-21 20:45,"Nemotron-3.5-Bolt-E4B-unlocked-Q4_K_M.gguf","ctx 65,536, GPU auto-fit, port 8089",4.6,4405,5888,101.8
+2026-11-21 20:48,"MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf","ctx 32,768, GPU auto-fit, port 8089",6.2,6589,3642,66.1
+2026-11-21 20:48,"Meta-Llama-3-8B-Instruct-abliterated-v3-Q8_0.gguf","ctx 32,768, GPU auto-fit, port 8089",8.7,10007,1329,12.7
+2026-11-21 20:49,"Meta-Llama-3-8B-Instruct-abliterated-v3-Q8_0.gguf","ctx 32,768, GPU auto-fit, 12 threads, port 8089",6.6,9975,1331,12.6
+2026-11-21 20:49,"Meta-Llama-3-8B-Instruct-abliterated-v3-Q8_0.gguf","ctx 16,384, GPU auto-fit, port 8089",5.6,9982,6228,52.0
+2026-11-21 20:50,"Ornith-1.5-9B-CodeAlpaca-NormFix-Q6_K.gguf","ctx 16,384, GPU auto-fit, port 8089",6.7,7251,3381,58.2
+2026-11-21 20:54,"Hy-MT2-7B-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,6792,6108,86.0
+2026-11-21 20:55,"Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",6.2,6999,3614,63.7
+2026-11-22 12:20,"Bonsai-8B-Q1_0.gguf","ctx 16,384, GPU auto-fit, port 8089",2.1,3634,6674,217.8
+2026-11-22 12:20,"Dolphin3.0-Llama3.1-8B-abliterated.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,6741,6035,83.9
+2026-11-22 12:20,"gemma-4-E4B-it-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, vision, port 8089",5.6,4270,6327,103.6
+2026-11-22 12:21,"gemma-4-E4B-it-Q5_K_M.gguf","ctx 16,384, GPU auto-fit, vision, port 8089",5.1,4761,6337,93.8
+2026-11-22 12:21,"gemma4-coding-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",7.1,9061,1620,50.5
+2026-11-22 12:22,"granite-4.2-8b-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.1,7936,5151,72.7
+2026-11-22 12:22,"hermes-2-pro-llama-3-8b.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,6778,6044,84.6
+2026-11-22 12:22,"Hy-MT2-7B-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,6803,5967,83.5
+2026-11-22 12:23,"LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5129,11132,239.4
+2026-11-22 12:23,"LFM3-1.7B-F16.gguf","ctx 16,384, GPU auto-fit, port 8089",3.6,3789,10640,110.0
+2026-11-22 12:23,"LFM3-Omni-2B-BF16.gguf","ctx 16,384, GPU auto-fit, port 8089",3.6,3740,10189,112.3
+2026-11-22 12:23,"LFM3-VL-2B-BF16.gguf","ctx 16,384, GPU auto-fit, vision, port 8089",4.1,4541,9815,109.9
+2026-11-22 12:24,"Ling-3.0-tiny-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5012,4782,175.1
+2026-11-22 12:24,"Ling-3.0-tiny-Q6_K_L.gguf","ctx 16,384, GPU auto-fit, port 8089",6.2,6862,4566,159.0
+2026-11-22 12:24,"Meta-Llama-3-8B-Instruct-abliterated-v3-Q8_0.gguf","ctx 16,384, GPU auto-fit, port 8089",7.2,9636,5951,51.4
+2026-11-22 12:25,"Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,6822,6060,83.7
+2026-11-22 12:25,"MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.6,6111,3663,70.9
+2026-11-22 12:25,"MiniCPM5-2B-bf16.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5237,10772,88.6
+2026-11-22 12:26,"Nemotron-3.5-Bolt-E4B-unlocked-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,3616,6107,102.4
+2026-11-22 12:26,"NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,3992,5320,92.9
+2026-11-22 12:26,"onoai-basalt-2.5-pro.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5468,6322,86.0
+2026-11-22 12:27,"Ornith-1.5-9B-CodeAlpaca-NormFix-Q6_K.gguf","ctx 16,384, GPU auto-fit, port 8089",6.2,7254,3317,60.3
+2026-11-22 12:27,"qwen2.5-7b-instruct.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5428,6404,88.7
+2026-11-22 12:28,"Qwen3-8B-Q8_0.gguf","ctx 16,384, GPU auto-fit, port 8089",8.2,9901,3373,24.0
+2026-11-22 12:28,"Qwen3-VL-4B-Thinking-BF16.gguf","ctx 16,384, GPU auto-fit, port 8089",8.2,9971,3633,20.5
+2026-11-22 12:29,"Qwen3.5-9B-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.1,5919,3545,73.6
+2026-11-22 12:29,"Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",6.6,7130,3663,61.9
+2026-11-22 12:29,"Qwen3.5-9B.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.1,5847,3630,74.5
+2026-11-22 12:30,"Qwen3VL-8B-Instruct-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, vision, port 8089",9.2,8695,5892,81.0
+2026-11-22 12:30,"Qwythos-9B-v2-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.6,5961,2975,73.5
+2026-11-22 12:30,"Saathimed_AxonMed-7B-Flash-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,5524,6437,83.2
+2026-11-22 12:30,"Tenet-8B-Llama3.1-Unslop-v1-cka-q4_k_m.gguf","ctx 16,384, GPU auto-fit, port 8089",5.1,7185,6031,77.1
+2026-11-22 12:31,"TwIL-8B-Q4_K_M-balanced.gguf","ctx 16,384, GPU auto-fit, port 8089",4.6,7764,4665,73.6
+2026-11-22 12:31,"Underdog-Saluki-27B-1.0-IQ2-mix.gguf","ctx 16,384, GPU auto-fit, vision, port 8089",13.8,9947,532,21.9
+2026-11-22 12:32,"Underdog-Saluki-27B-1.0-IQ2-mix.gguf","ctx 16,384, GPU auto-fit, 12 threads, vision, port 8089",8.2,10127,769,26.4
+2026-11-23 17:41,"Bonsai-8B-Q1_0.gguf","ctx 32,768, GPU auto-fit, port 8089",2.6,5949,5130,178.9
+2026-11-23 17:41,"Dolphin3.0-Llama3.1-8B-abliterated.Q4_K_M.gguf","ctx 32,768, GPU auto-fit, port 8089",7.6,8647,1216,9.4
+2026-11-23 17:43,"Dolphin3.0-Llama3.1-8B-abliterated.Q4_K_M.gguf","ctx 32,768, GPU auto-fit, port 8089",53.2,8890,2492,40.1
+2026-11-23 17:43,"Dolphin3.0-Llama3.1-8B-abliterated.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.1,6783,4931,66.0
+2026-11-23 17:44,"Meta-Llama-3-8B-Instruct-abliterated-v3-Q8_0.gguf","ctx 16,384, GPU auto-fit, port 8089",9.1,9556,5457,42.0
+2026-11-23 18:19,"TwIL-8B-Q4_K_M-balanced.gguf","ctx 16,384, GPU auto-fit, port 8089",5.6,7756,4794,73.6
+2026-11-23 18:53,"Bonsai-8B-Q1_0.gguf","ctx 16,384, GPU auto-fit, port 8089",2.1,3642,5495,249.8
+2026-11-23 18:55,"Bonsai-8B-Q1_0.gguf","ctx 16,384, GPU auto-fit, port 8089",2.1,3654,5631,246.1
+2026-11-23 19:14,"Dolphin3.0-Llama3.1-8B-abliterated.Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.1,6785,5313,80.3
+2026-11-24 10:22,"Ling-3.0-tiny-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",5.6,5019,4364,156.2
+2026-11-25 15:04,"qwen2.5-coder-14b-instruct-q3_k_m.gguf","ctx 16,384, GPU auto-fit, KV in RAM, port 8089",11.2,6993,1396,9.6
+2026-11-25 15:04,"qwen2.5-coder-14b-instruct-q3_k_m.gguf","ctx 16,384, GPU auto-fit, port 8089",10.7,9949,2060,41.7
+2026-11-25 15:05,"Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q6_K.gguf","ctx 16,384, GPU auto-fit, port 8089",10.2,8370,2968,42.6
+2026-11-26 09:20:55,"Bonsai-8B-Q1_0.gguf","ctx 16,384, GPU auto-fit, port 8089",2.6,3725,5107,206.2
+2026-11-26 12:24:53,"Bonsai-8B-Q1_0.gguf","ctx 16,384, GPU auto-fit, port 8089",2.1,3681,5226,225.1
+2026-11-26 12:25:39,"Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q6_K.gguf","ctx 16,384, GPU auto-fit, port 8089",9.1,8365,2859,45.2
+2026-11-28 13:43:07,"granite-8b-code-base-4k-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.1,7294,4374,76.1
+2026-11-28 13:43:25,"OpenCoder-8B-Instruct-Q4_K_M.gguf","ctx 16,384, GPU auto-fit, port 8089",4.1,6693,5554,82.1
+2026-11-28 19:32:45,"Ternary-Bonsai-2.5-27B-Q2_0.gguf","ctx 16,384, GPU auto-fit, port 8089",8.1,9015,1152,44.4
