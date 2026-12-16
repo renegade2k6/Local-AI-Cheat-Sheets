@@ -2,6 +2,8 @@
 
 Plain-English guides for running AI models on your own PC with [llama.cpp](https://github.com/ggml-org/llama.cpp) and GGUF files. Written from real testing on a 12 GB RTX 4070 Ti.
 
+[All Guides](https://renegade5357.gumroad.com/)
+
 ## Free reference
 
 **[AI / LLM Acronym Cheat Sheet](ai-llm-acronym-cheat-sheet.md)**: plain-English meanings for the abbreviations you meet when running local AI (also on [Gumroad](https://renegade5357.gumroad.com/l/ai-llm-acronym-cheat-sheet) as PDF and EPUB).
